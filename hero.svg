@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">0xASHURA — Mihir Limbad</title><desc id="desc">Security research, automation and detection. A dark forest green cybersecurity banner with a geometric monogram.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a19"/><stop offset=".55" stop-color="#071211"/><stop offset="1" stop-color="#170c10"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2ac7a0" stop-opacity=".19"/><stop offset="1" stop-color="#2ac7a0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="mark" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#38e0ae"/><stop offset="1" stop-color="#f0fff9"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7fd9b9" stroke-opacity=".07"/></pattern>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#74cdb4" stroke-opacity=".2"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="368" rx="18" fill="url(#bg)" stroke="#20463c" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="366" rx="17" fill="url(#grid)"/>
+<circle cx="911" cy="179" r="225" fill="url(#halo)"/>
+<path d="M32 67V35H237 M1168 67V35H1110 M32 302V335H106 M1168 302V335H1100" fill="none" stroke="#4ec9a4" stroke-width="2"/>
+<rect x="32" y="34" width="40" height="3" fill="#43e4ae"/>
+<rect x="1128" y="34" width="40" height="3" fill="#fb655e"/>
+<g font-family="monospace">
+  <text x="52" y="65" font-size="15" letter-spacing="3" fill="#7ee0bd">ASHURA / SECURITY RESEARCH</text>
+  <text x="52" y="134" font-size="20" letter-spacing="4" fill="#e6ede8">MIHIR LIMBAD</text>
+  <text x="48" y="219" font-size="96" font-weight="900" letter-spacing="-7" fill="#eaf7ee">0xASHURA<tspan fill="#fb655e">_</tspan></text>
+  <text x="54" y="260" font-size="21" fill="#9daea7" letter-spacing="1">Find the exposure. Verify the risk.</text>
+  <path d="M54 284H668" stroke="#2f5a4c"/>
+  <text x="54" y="314" font-size="14" fill="#74ddb6" letter-spacing="1">OFFENSIVE SECURITY</text>
+  <circle cx="236" cy="309" r="3" fill="#fb655e"/>
+  <text x="252" y="314" font-size="14" fill="#74ddb6" letter-spacing="1">AUTOMATION</text>
+  <circle cx="367" cy="309" r="3" fill="#fb655e"/>
+  <text x="383" y="314" font-size="14" fill="#74ddb6" letter-spacing="1">DEFENSIVE SECURITY</text>
+</g>
+<g transform="translate(939 183)">
+  <circle r="139" fill="none" stroke="#2f8e71" stroke-dasharray="2 10" stroke-width="2"/>
+  <circle r="120" fill="none" stroke="#73d5ad" stroke-opacity=".32"/>
+  <circle r="100" fill="#081a17" stroke="#397b66" stroke-opacity=".8"/>
+  <circle r="81" fill="none" stroke="#397b66" stroke-opacity=".55" stroke-dasharray="3 8"/>
+  <path d="M-139 0H-111M111 0H139M0 -139V-111M0 111V139" stroke="#7ee0bd" stroke-width="2"/>
+  <path d="M-85 -85L-101 -101M85 -85L101 -101M-85 85L-101 101M85 85L101 101" stroke="#fb655e" stroke-width="3"/>
+  <path d="M-64 64L0 -82L64 64H26L15 36H-15L-26 64Z M-5 11H5L0 -6Z" fill="url(#mark)" fill-rule="evenodd"/>
+  <path d="M-53 69L52 -59M-60 75L60 75" stroke="#fb655e" stroke-width="3"/>
+  <circle cx="118" cy="-79" r="4" fill="#fb655e"/>
+  <circle cx="-117" cy="73" r="4" fill="#7ee0bd"/>
+</g>
+</svg>
